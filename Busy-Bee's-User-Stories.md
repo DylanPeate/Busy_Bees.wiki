@@ -1,5 +1,5 @@
 
-# Users
+# **Users**
 ## Sign Up
 * When visiting the signup form (/signup(?)), I should be able to sign up or login.
 * Be able to enter email, username, and preferred password in the signup form.
@@ -23,7 +23,7 @@
 
 ***
 
-# Tasks
+# **Tasks**
 * Should be able to CREATE tasks easily.
 * Should be able to READ the tasks that I have.
 * Should be able to UPDATE any of my tasks.
@@ -34,7 +34,7 @@
 
 ***
 
-# Lists
+# **Lists**
 * Should be able to CREATE lists easily.
 * Should be able to READ the lists that I have.
 * Should be able to UPDATE any of my lists.
@@ -45,7 +45,7 @@
 
 ***
 
-# List(s) Summary
+# **List(s) Summary**
 * Should be able to see all of my tasks 
 * Should be able to see the time that each task was created and due if applicable.
 * Should be able to see the total number of tasks I have completed.
@@ -53,6 +53,6 @@
 
 ***
 
-# Search
+# **Search**
 * Should be able to search task by any field the task has (due date, name, priority, etc.)
 * Searched tasks should be easy to navigate.
