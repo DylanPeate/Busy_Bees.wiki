@@ -45,7 +45,7 @@
 
 ***
 
-# **List(s) Summary**
+# **List Summary**
 > * Should be able to see all of my tasks 
 > * Should be able to see the time that each task was created and due if applicable.
 > * Should be able to see the total number of tasks I have completed.
