@@ -1,10 +1,10 @@
 
 # **Users**
 ### Sign Up
-* When visiting the signup form (/signup(?)), I should be able to sign up or login.
-* Be able to enter email, username, and preferred password in the signup form.
-* After signing up, I should be automatically logged into my newly created account.
-* If I enter invalid data, I should see a clear error message telling me what I entered incorrectly.
+> * When visiting the signup form (/signup(?)), I should be able to sign up or login.
+> * Be able to enter email, username, and preferred password in the signup form.
+> * After signing up, I should be automatically logged into my newly created account.
+> * If I enter invalid data, I should see a clear error message telling me what I entered incorrectly.
 
 ### Login
 * If I have an registered account, I should be able to login to the site via a login form so that I can have authorized user privileges.
