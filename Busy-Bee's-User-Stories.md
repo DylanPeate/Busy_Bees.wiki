@@ -13,7 +13,7 @@
 > * If I don't have a registered account, there should be a clear and visible button where I should be able to follow the "Signup" steps.
 
 ### Demo User
-> * As an unregistered and unauthorized user, there should be an easy-to-find and clear button on both the "Signup" and "Login" pages that would allow me to visit the site as a guest without having to sign up or login to test out the site's features and functionalities.
+* As an unregistered and unauthorized user, there should be an easy-to-find and clear button on both the "Signup" and "Login" pages that would allow me to visit the site as a guest without having to sign up or login to test out the site's features and functionalities.
 
 
 ### Logout
@@ -56,5 +56,5 @@
 ***
 
 # **Search**
-> * I want to be able to search specific tasks based on certain criteria such as the due date, name, title, priority, etc.
-> * The search results should be well organized and easy to navigate.
+* I want to be able to search specific tasks based on certain criteria such as the due date, name, title, priority, etc.
+* The search results should be well organized and easy to navigate.
