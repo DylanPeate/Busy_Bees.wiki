@@ -68,4 +68,4 @@
 # **Search**
 * I want to be able to search specific tasks based on certain criteria such as:
   * the due date, name, title, priority, etc.
-* The search results should be well organized and easy to navigate.
+* The search results should be well organized by a certain criteria.
