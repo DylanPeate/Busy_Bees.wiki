@@ -4,34 +4,43 @@
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a signup form.
    * I should be able to enter email, username, and preferred password in the signup form.
    * After signing up, I would like to be automatically logged into my newly created account and be redirected to the homepage of the site.
-   * If I enter invalid data, I should see a clear error message telling me what I entered incorrectly.
+ * If I enter invalid data:
+   * I should see a clear error message telling me what I entered incorrectly.
 
 ### Login
-* As a registered and unauthorized user, I would like to be able to login to the site via a login form so that I can have authorized user privileges.
+* As a registered and unauthorized user:
+   * I would like to be able to login to the site via a login form so that I can have authorized user privileges.
    * I would like to be able to enter my registered email and password on a clearly laid out form.
    * If I enter invalid data, I should see a clear error message telling me that my input values are invalid.
    * If I don't have a registered account, there should be a clear and visible button where I should be able to follow the "Signup" steps.
 
 ### Demo User
-* As an unregistered and unauthorized user, there should be an easy-to-find and clear button on both the "Signup" and "Login" pages that would allow me to visit the site as a guest without having to sign up or login to test out the site's features and functionalities.
+* As an unregistered and unauthorized user: 
+  * There should be an easy-to-find and clear button on both the "Signup" and "Login" pages 
+  * These will allow me to visit the site as a guest without having to sign up or login to test out the site's features and functionalities.
 
 
 ### Logout
-* As a logged in user, I want to logout via an easy to find "Logout" button on the navigation bar.
-   * After being logged out, we should be redirected to the homepage with my username prefilled in the input box value still there.
+* As a logged in user:
+  * I want to logout via an easy to find "Logout" button on the navigation bar.
+  * After being logged out, we should be redirected to the homepage with my username prefilled in the input box value still there.
 
 
 
 ***
 
 # **Tasks**
-* As a logged in user, when I'm on the "**_create a task page_**", creating new tasks should be easily accessible via a clearly visible user interface.
-   * Upon creating a new task, the submission/saving process should be easy.
-   * If I wanted to detail my tasks with a priority status, notes, a due date, or to categorize them into a specific list, I should have the options displayed within the **_create a new task page_**.
+* As a logged in user:
+   * When I'm on the "**_create a task page_**", creating new tasks should be easily accessible via a clearly visible user interface.
+     * Upon creating a new task, the submission/saving process should be easy.
+   * If I wanted to detail my tasks with a priority status, notes, a due date, or to categorize them into a specific list:
+     * I should have the options displayed within the **_create a new task page_**.
    * Accessing my tasks should display in an organized manner.
-   * If I wanted to update a task, I should be redirected to a form where I can edit the selected task.
-   * If I decided to not edit the task, I should have a "cancel" button that will redirect me back to the tasks page.
-   * I should be able to delete my tasks via a delete button.
+   * If I wanted to update a task:
+     * I should be redirected to a form where I can edit the selected task.
+   * If I decided to not edit the task:
+     * There must be a "cancel" button that will redirect me back to the tasks page.
+     * I should be able to delete my tasks via a delete button.
 
 
 ***
