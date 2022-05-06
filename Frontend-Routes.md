@@ -13,6 +13,6 @@ This page displays a signup form.
 ## ``` /app ```
 A home page for logged-in users.
   * ``` POST /search/:search-field ```
-  * ``` GET /new-form ```
-  * ``` POST /new-form ```
+  * ``` GET /new-list ```
+  * ``` POST /new-list ```
   
