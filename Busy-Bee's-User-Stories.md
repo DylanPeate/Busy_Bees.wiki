@@ -59,11 +59,13 @@
 ***
 
 # **List Summary**
-* Within a List page, there should be a List Summary that states the number of tasks I have and the number of tasks that are completed.
+* Within a List page: 
+  * There should be a List Summary that states the number of tasks I have and the number of tasks that are completed.
 
 
 ***
 
 # **Search**
-* I want to be able to search specific tasks based on certain criteria such as the due date, name, title, priority, etc.
+* I want to be able to search specific tasks based on certain criteria such as:
+  * the due date, name, title, priority, etc.
 * The search results should be well organized and easy to navigate.
