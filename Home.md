@@ -6,6 +6,4 @@ Busy Bees, a [Remember the Milk](https://www.rememberthemilk.com/) clone, is an 
 
 ## [Feature List](https://github.com/DylanPeate/Busy_Bees/wiki/Busy-Bee's-Feature-List)
 
-***
-
 List of features needed for the minimum viable product (MVP).
