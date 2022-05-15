@@ -18,7 +18,3 @@
 * Show number of tasks completed
 # Search
 * Search by any task field
-# Sort (bonus)
-# Dark Mode (bonus)
-# Smart Lists (bonus)
-# Sub Tasks (bonus)
