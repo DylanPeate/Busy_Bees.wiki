@@ -1,5 +1,7 @@
 Welcome to the Busy Bees wiki!
 
+Developers: Dylan Peate, Danny Toan, Anthony Rodriguez, Brian Kim
+
 This project is based off of [Remember the Milk](https://www.rememberthemilk.com/). 
 
 [Busy Bees](https://busy-bees-attempt-2.herokuapp.com/), a _Remember the Milk_ clone, is a web application that allows users to create customized lists of tasks to help them keep organized in their everyday lives.
