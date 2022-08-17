@@ -1,6 +1,6 @@
 Welcome to the Busy Bees wiki!
 
-Developers: Dylan Peate, Danny Toan, Anthony Rodriguez, Brian Kim
+**Developers:** Dylan Peate, Danny Toan, Anthony Rodriguez, Brian Kim
 
 This project is based off of [Remember the Milk](https://www.rememberthemilk.com/). 
 
